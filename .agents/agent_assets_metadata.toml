@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "DSC6F_WakeUDExDvm0tHP"
+uri = "file://artifacts/portfolio/public/images/hero-bg.png"
+type = "image"
+title = "Abstract warm data hero"
+
+[[generated]]
+id = "LunA_H8lMMOSuYzf7OyU3"
+uri = "file://artifacts/portfolio/public/images/gramcare.png"
+type = "image"
+title = "GramCareAI abstract visual"
+
+[[generated]]
+id = "BJaS0TRNHZzuwjTBAe_zh"
+uri = "file://artifacts/portfolio/public/images/project-heart.png"
+type = "image"
+title = "Heart ML visual"
+
+[[generated]]
+id = "_Kw7Ee4WLgUPX8OpztXnV"
+uri = "file://artifacts/portfolio/public/images/project-laptops.png"
+type = "image"
+title = "Laptop compare visual"
+
+[[generated]]
+id = "nDCGTCEGjT-wL-E9Nfphj"
+uri = "file://artifacts/portfolio/public/images/project-realestate.png"
+type = "image"
+title = "Real estate ML visual"
+
+[[generated]]
+id = "gG1zEvqeTFjEcjnEk0zJ8"
+uri = "file://artifacts/portfolio/public/images/project-walmart.png"
+type = "image"
+title = "generated_image"
